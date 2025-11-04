@@ -26,7 +26,7 @@ Third-party services
 - No developer-controlled servers are used. The only external communication is browser → imdb.com.
 - Third-party libraries included:
      * webextension-polyfill. See [LICENSE](https://github.com/mozilla/webextension-polyfill/blob/master/LICENSE).
-     * pico css. See [LICENSE](https://github.com/picocss/pico/blob/main/LICENSE.md)
+     * Pico CSS. See [LICENSE](https://github.com/picocss/pico/blob/main/LICENSE.md).
 
 Contact
 - Repository: [FilmRatio Repo](https://github.com/singh-ab/filmratio)
