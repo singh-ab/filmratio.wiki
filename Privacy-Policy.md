@@ -10,8 +10,11 @@ Summary
 - Lookups performed in private/incognito windows are not persisted to storage.
 - No analytics, telemetry, or user-identifying data are collected or transmitted to third parties.
 
+Personal Data Collection 
+- FilmRatio **does not** collect any personal data. Only publicly available IMDb IDs, and aspect ratio results are cached locally for performance. No browsing history, website content, or user-identifying information is accessed or transmitted.
+
 Data items accessed
-- IMDb title identifier (e.g., tt0123456) — used to construct the IMDb technical-page URL.
+- IMDb title identifier.
 - Aspect ratio results parsed from the fetched page.
 - Minimal usage counters (total lookups, cache hits, IMDb requests) stored locally.
 
@@ -19,7 +22,7 @@ Why we fetch data
 - To display the film aspect ratio on Letterboxd film pages and in the extension UI.
 
 Retention and storage
-- Cached aspect ratio results are stored locally (chrome.storage.local) for 30 days.
+- Cached aspect ratio results are stored locally (browser local storage) for 30 days.
 - Incognito/private lookups are never written to persistent storage.
 
 Third-party services
